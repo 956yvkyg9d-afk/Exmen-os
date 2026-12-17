@@ -2,7 +2,7 @@
 
 **Exmen OS**, Linux altyapısı üzerine inşa edilmiş, sade tasarıma sahip ve HTML tabanlı arayüz teknolojilerini kullanan modern bir işletim sistemi projesidir.
 
-🌐 **Resmi Web Sitesi:** [Exmen OS Ana Sayfa](https://google.com)
+🌐 **Resmi Web Sitesi:** [Exmen OS Ana Sayfa](https://sites.google.com/view/exmen-os/ana-sayfa)
 
 ---
 
@@ -19,7 +19,7 @@
 
 * **Mevcut Sürüm:** Beta (Test Sürümü)
 * **Durum:** Aktif olarak geliştirilmektedir — kararlı tam sürüm çok yakında yayınlanacaktır.
-* **İndirme Bağlantısı:** Projenin son dosyalarına bu GitHub deposundan veya [Exmen OS Web Sitesi](https://google.com) üzerinden ulaşabilirsiniz.
+* **İndirme Bağlantısı:** Projenin son dosyalarına bu GitHub deposundan veya [Exmen OS Web Sitesi](https://sites.google.com/view/exmen-os/ana-sayfa) üzerinden ulaşabilirsiniz.
 
 ---
 
